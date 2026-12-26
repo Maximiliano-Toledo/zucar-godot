@@ -4,7 +4,7 @@ Juego de acción para Windows, con personajes a elección y multijugador de hast
 
 ## Descargar
 
-- **[Zucar 1](https://github.com/Maximiliano-Toledo/zucar-godot/releases/latest/download/Zucar-1.zip)**, la última versión
+- **[Zucar 1 (v0.11.0)](https://github.com/Maximiliano-Toledo/zucar-godot/releases/download/v0.11.0/Zucar-1.zip)**
 - **[Zucar 2](https://github.com/Maximiliano-Toledo/zucar-godot/releases/download/v0.9.1/Zucar-2.zip)**
 
 No hace falta instalar nada: clic derecho en el archivo, **Extraer todo**, y doble clic en el `.exe`. El archivo `.pck` tiene que quedar al lado.
